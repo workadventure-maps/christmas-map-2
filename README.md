@@ -12,7 +12,7 @@ npm install
 npm run start
 ```
 
-The project will run at http://localhost:8080/
+The project will run at http://localhost:5173/
 
 ## Licenses
 
@@ -20,7 +20,7 @@ This project contains multiple licenses:
 
 * [Code license](./LICENSE.code) *(all files except those for other licenses)*
 * [Map license](./LICENSE.map) *(`map.json` and the map visual as well)*
-* [Assets license](./LICENSE.assets) *(the files inside the `src/assets/` folder)*
+* [Assets license](./LICENSE.assets) *(the files inside the `tilesets/` and `sounds/` folders)*
 
 ### About third party assets
 
